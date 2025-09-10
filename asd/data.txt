@@ -1,0 +1,72 @@
+	Lukas Busack
+ELO: 5188 (24) / SR: 9.96 (0.11), Incident Points: 5
+1
+	 01:29.955	17	0:25:40.128		<> 0		
+2
+	Marvin Moritz
+ELO: 4460 (22) / SR: 6.69 (0.34), Incident Points: 3
+2
+	01:30.337	17	0:25:45.550	+ 00:05.422	<> 0		
+3
+	Adam Penzes
+ELO: 4040 (17) / SR: 9.99 (0.24), Incident Points: 3
+3
+	01:30.567	17	0:26:00.914	+ 00:20.786	 1		
+4
+	Sascha Seufert
+ELO: 2006 (48) / SR: 7.91 (0.38), Incident Points: 1
+9
+	01:31.370	17	0:26:06.228	+ 00:26.100	 1		
+5
+	Julien Lombric | JB17
+ELO: 2279 (30) / SR: 7.71 (0.38), Incident Points: 1
+8
+	01:31.582	17	0:26:11.265	+ 00:31.137	 2		
+6
+	Dylan Ghisgand
+ELO: 2275 (19) / SR: 6.64 (0.15), Incident Points: 6
+7
+	01:31.047	17	0:26:11.957	+ 00:31.829	<> 0		
+7
+	Stefan Brouwer
+ELO: 3159 (-11) / SR: 6.94 (0.09), Incident Points: 7
+4
+	01:31.272	17	0:26:12.458	+ 00:32.330	 -4		
+8
+	Steven Wiggins
+ELO: 2255 (-2) / SR: 9.87 (0.31), Incident Points: 2
+6
+	01:31.520	17	0:26:14.203	+ 00:34.075	<> 0		
+9
+	Alexandre Clerteaud | JB17
+ELO: 1302 (15) / SR: 5.58 (0.22), Incident Points: 4
+11
+	01:32.092	17	0:26:28.330	+ 00:48.202	<> 0		
+10
+	Matt Dietsch/TR
+ELO: 1112 (8) / SR: 8.52 (0.15), Incident Points: 4
+13
+	01:32.392	17	0:26:30.516	+ 00:50.388	<> 0		
+11
+	Rinken Stoerenson
+ELO: 1233 (-5) / SR: 6.07 (0.45), Incident Points: 0
+12
+	01:32.252	17	0:26:32.081	+ 00:51.953	 2		
+12
+	Dawid Góźdź
+ELO: 2460 (-50) / SR: 5.85 (0.42), Incident Points: 1
+5
+	01:32.620	17	0:26:37.981	+ 00:57.853	 -1		
+13
+	Dariusz Szlapka
+ELO: 1137 (-23) / SR: 6.97 (-0.09), Incident Points: 11
+14
+	01:32.790	17	0:26:46.654	+ 01:06.526	 2		
+14
+	Flavio Eduardo
+ELO: 1087 (-33) / SR: 7.55 (0.15), Incident Points: 5
+15
+	01:33.215	17	0:26:59.993	+ 01:19.865	<> 0		
+15
+	Peter Hunt
+ELO: 1574 (-59) / SR: 5.8 (0.09), Incident Points: 1

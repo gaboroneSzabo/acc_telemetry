@@ -1,0 +1,199 @@
+'''"Physics" :{
+                        "packed_id":obj.Physics.packed_id,
+                        "gas":obj.Physics.gas,
+                        "brake":obj.Physics.brake,
+                        "fuel":obj.Physics.fuel,
+                        "gear":obj.Physics.gear,
+                        "rpm":obj.Physics.rpm,
+                        "steer_angle":obj.Physics.steer_angle,
+                        "speed_kmh":obj.Physics.speed_kmh,
+                        "velocity": {
+                            "x": obj.Physics.velocity.x,
+                            "y": obj.Physics.velocity.y,
+                            "z": obj.Physics.velocity.z,
+                                
+                        },
+                        "g_force": {
+                            "x": obj.Physics.g_force.x,
+                            "y": obj.Physics.g_force.y,
+                            "z": obj.Physics.g_force.z,
+                        },
+                        "wheel_slip": {
+                            "front_left": obj.Physics.wheel_slip.front_left,
+                            "front_right": obj.Physics.wheel_slip.front_right,
+                            "rear_left": obj.Physics.wheel_slip.rear_left,
+                            "rear_right": obj.Physics.wheel_slip.rear_right
+                        },
+                        "wheel_pressure": {
+                            "front_left": obj.Physics.wheel_pressure.front_left,
+                            "front_right": obj.Physics.wheel_pressure.front_right,
+                            "rear_left": obj.Physics.wheel_pressure.rear_left,
+                            "rear_right": obj.Physics.wheel_pressure.rear_right
+                        },
+                        "wheel_angular_s":{
+                            "front_left": obj.Physics.wheel_angular_s.front_left,
+                            "front_right": obj.Physics.wheel_angular_s.front_right,
+                            "rear_left": obj.Physics.wheel_angular_s.rear_left,
+                            "rear_right": obj.Physics.wheel_angular_s.rear_right
+                        },
+                        "tyre_core_temp": {
+                            "front_left": obj.Physics.tyre_core_temp.front_left,
+                            "front_right": obj.Physics.tyre_core_temp.front_right,
+                            "rear_left": obj.Physics.tyre_core_temp.rear_left,
+                            "rear_right": obj.Physics.tyre_core_temp.rear_right
+                        },
+                        "suspension_travel":{
+                            "front_left": obj.Physics.suspension_travel.front_left,
+                            "front_right": obj.Physics.suspension_travel.front_right,
+                            "rear_left": obj.Physics.suspension_travel.rear_left,
+                            "rear_right": obj.Physics.suspension_travel.rear_right
+                        },
+                        "tc":obj.Physics.tc,
+                        "heading":obj.Physics.heading,
+                        "pitch":obj.Physics.pitch,
+                        "roll":obj.Physics.roll,
+                        "car_damage":{
+                            "front": obj.Physics.car_damage.front,
+                            "rear": obj.Physics.car_damage.rear,
+                            "left": obj.Physics.car_damage.left,
+                            "right": obj.Physics.car_damage.right,
+                            "center": obj.Physics.car_damage.center
+                            }, 
+                        "pit_limiter_on":obj.Physics.pit_limiter_on,
+                        "abs":obj.Physics.abs,
+                        "autoshifter_on":obj.Physics.autoshifter_on,
+                        "turbo_boost":obj.Physics.turbo_boost,
+                        "air_temp":obj.Physics.air_temp,
+                        "road_temp":obj.Physics.road_temp,
+                        "local_angular_vel":{
+                            "x": obj.Physics.local_angular_vel.x,
+                            "y": obj.Physics.local_angular_vel.y,
+                            "z": obj.Physics.local_angular_vel.z,
+                            },
+                        "final_ff":obj.Physics.final_ff,
+                        "brake_temp":{
+                            "front_left": obj.Physics.brake_temp.front_left,
+                            "front_right": obj.Physics.brake_temp.front_right,
+                            "rear_left": obj.Physics.brake_temp.rear_left,
+                            "rear_right": obj.Physics.brake_temp.rear_right
+                            },
+                        "clutch":obj.Physics.clutch,
+                        "tyre_contact_point":{
+                            "front_left": {
+                                "x": obj.Physics.tyre_contact_point.front_left.x,
+                                "y": obj.Physics.tyre_contact_point.front_left.y,
+                                "z": obj.Physics.tyre_contact_point.front_left.z,
+                            },
+                            "front_right": {
+                                "x": obj.Physics.tyre_contact_point.front_right.x,
+                                "y": obj.Physics.tyre_contact_point.front_right.y,
+                                "z": obj.Physics.tyre_contact_point.front_right.z,
+                            },
+                            "rear_left": {
+                                "x": obj.Physics.tyre_contact_point.rear_left.x,
+                                "y": obj.Physics.tyre_contact_point.rear_left.y,
+                                "z": obj.Physics.tyre_contact_point.rear_left.z,
+                            },
+                            "rear_right": {
+                                "x": obj.Physics.tyre_contact_point.rear_right.x,
+                                "y": obj.Physics.tyre_contact_point.rear_right.y,
+                                "z": obj.Physics.tyre_contact_point.rear_right.z,
+                            }
+                            },
+                        "tyre_contact_normal":{
+                            "front_left": {
+                                "x": obj.Physics.tyre_contact_normal.front_left.x,
+                                "y": obj.Physics.tyre_contact_normal.front_left.y,
+                                "z": obj.Physics.tyre_contact_normal.front_left.z,
+                            },
+                            "front_right": {
+                                "x": obj.Physics.tyre_contact_normal.front_right.x,
+                                "y": obj.Physics.tyre_contact_normal.front_right.y,
+                                "z": obj.Physics.tyre_contact_normal.front_right.z,
+                            },
+                            "rear_left": {
+                                "x": obj.Physics.tyre_contact_normal.rear_left.x,
+                                "y": obj.Physics.tyre_contact_normal.rear_left.y,
+                                "z": obj.Physics.tyre_contact_normal.rear_left.z,
+                            },
+                            "rear_right": {
+                                "x": obj.Physics.tyre_contact_normal.rear_right.x,
+                                "y": obj.Physics.tyre_contact_normal.rear_right.y,
+                                "z": obj.Physics.tyre_contact_normal.rear_right.z,
+                            }
+                            },
+                        "tyre_contact_heading":{
+                            "front_left": {
+                                "x": obj.Physics.tyre_contact_heading.front_left.x,
+                                "y": obj.Physics.tyre_contact_heading.front_left.y,
+                                "z": obj.Physics.tyre_contact_heading.front_left.z,
+                            },
+                            "front_right": {
+                                "x": obj.Physics.tyre_contact_heading.front_right.x,
+                                "y": obj.Physics.tyre_contact_heading.front_right.y,
+                                "z": obj.Physics.tyre_contact_heading.front_right.z,
+                            },
+                            "rear_left": {
+                                "x": obj.Physics.tyre_contact_heading.rear_left.x,
+                                "y": obj.Physics.tyre_contact_heading.rear_left.y,
+                                "z": obj.Physics.tyre_contact_heading.rear_left.z,
+                            },
+                            "rear_right": {
+                                "x": obj.Physics.tyre_contact_heading.rear_right.x,
+                                "y": obj.Physics.tyre_contact_heading.rear_right.y,
+                                "z": obj.Physics.tyre_contact_heading.rear_right.z,
+                            }
+                            },
+                        "brake_bias":obj.Physics.brake_bias,
+                        "local_velocity":{
+                            "x": obj.Physics.local_velocity.x,
+                            "y": obj.Physics.local_velocity.y,
+                            "z": obj.Physics.local_velocity.z,
+                            },
+                        "slip_ratio":{
+                            "front_left": obj.Physics.slip_ratio.front_left,
+                            "front_right": obj.Physics.slip_ratio.front_right,
+                            "rear_left": obj.Physics.slip_ratio.rear_left,
+                            "rear_right": obj.Physics.slip_ratio.rear_right
+                            },
+                        "slip_angle":{
+                            "front_left": obj.Physics.slip_angle.front_left,
+                            "front_right": obj.Physics.slip_angle.front_right,
+                            "rear_left": obj.Physics.slip_angle.rear_left,
+                            "rear_right": obj.Physics.slip_angle.rear_right
+                            },
+                        "suspension_damage":{
+                            "front_left": obj.Physics.suspension_damage.front_left,
+                            "front_right": obj.Physics.suspension_damage.front_right,
+                            "rear_left": obj.Physics.suspension_damage.rear_left,
+                            "rear_right": obj.Physics.suspension_damage.rear_right
+                            },
+                        "water_temp":obj.Physics.water_temp,
+                        "brake_pressure":{
+                            "front_left": obj.Physics.brake_pressure.front_left,
+                            "front_right": obj.Physics.brake_pressure.front_right,
+                            "rear_left": obj.Physics.brake_pressure.rear_left,
+                            "rear_right": obj.Physics.brake_pressure.rear_right
+                            },
+                        "front_brake_compound":obj.Physics.front_brake_compound,
+                        "rear_brake_compound":obj.Physics.rear_brake_compound,
+                        "pad_life":{
+                            "front_left": obj.Physics.pad_life.front_left,
+                            "front_right": obj.Physics.pad_life.front_right,
+                            "rear_left": obj.Physics.pad_life.rear_left,
+                            "rear_right": obj.Physics.pad_life.rear_right
+                            },
+                        "disc_life":{
+                            "front_left": obj.Physics.disc_life.front_left,
+                            "front_right": obj.Physics.disc_life.front_right,
+                            "rear_left": obj.Physics.disc_life.rear_left,
+                            "rear_right": obj.Physics.disc_life.rear_right
+                            },
+                        "ignition_on":obj.Physics.ignition_on,
+                        "starter_engine_on":obj.Physics.starter_engine_on,
+                        "is_engine_running":obj.Physics.is_engine_running,
+                        "kerb_vibration":obj.Physics.kerb_vibration,
+                        "slip_vibration":obj.Physics.slip_vibration,
+                        "g_vibration":obj.Physics.g_vibration,
+                        "abs_vibration":obj.Physics.abs_vibration,
+                        },'''
