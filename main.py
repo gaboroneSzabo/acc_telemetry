@@ -10,7 +10,7 @@ from widgets.PedalCanvas import PedalCanvas
 from widgets.LapData import LapData
 from widgets.ChooseMenu import ChooseMenu
 from widgets.Tyre import Tyre
-from cars import stats
+from util.cars import stats
 import json
 from util.util import *
 from util.State import State
@@ -128,7 +128,7 @@ def progress():
                     root.attributes('-alpha', 1)
                     update(sm)    
                 else:
-                    root.attributes('-alpha', 0.3)                
+                    root.attributes('-alpha', 0)                
     asm.close()
         
 def readBestLap():
